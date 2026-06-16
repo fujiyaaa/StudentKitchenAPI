@@ -1,0 +1,26 @@
+[
+  {"nama": "Sushi",
+    "kategori": "Japanese Food",
+    "deskripsi": "Nasi dengan topping ikan segar dan rumput laut.",
+    "bahan": "Nasi sushi, salmon, nori, cuka beras",
+    "imageId": "sushi"
+  },
+  {"nama": "Ramen",
+    "kategori": "Japanese Noodle",
+    "deskripsi": "Mie kuah khas Jepang dengan kaldu gurih.",
+    "bahan": "Mie ramen, telur, chashu, kaldu ayam",
+    "imageId": "ramen"
+  },
+  {"nama": "Takoyaki",
+    "kategori": "Japanese Street Food",
+    "deskripsi": "Bola-bola tepung berisi potongan gurita.",
+    "bahan": "Tepung takoyaki, gurita, saus takoyaki",
+    "imageId": "takoyaki"
+  },
+  {"nama": "Katsu Curry",
+    "kategori": "Japanese Curry",
+    "deskripsi": "Nasi kari Jepang dengan chicken katsu renyah.",
+    "bahan": "Nasi, chicken katsu, kari Jepang",
+    "imageId": "katsucurry"
+  }
+]
